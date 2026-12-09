@@ -25,3 +25,4 @@ dist-ssr
 
 # generado en predev/prebuild
 public/data/manifest.json
+coverage
